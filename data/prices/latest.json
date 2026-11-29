@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-11-28T13:44:38.755Z",
+ "generatedAt": "2026-11-29T13:51:19.250Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-11-28T13:44:38.755Z",
+   "fetchedAt": "2026-11-29T13:51:19.250Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-11-28T13:44:38.755Z",
+   "fetchedAt": "2026-11-29T13:51:19.250Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-11-28T13:44:38.755Z",
+   "fetchedAt": "2026-11-29T13:51:19.250Z",
    "stale": false,
    "products": {
     "ui": {
@@ -658,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-11-28",
-      "validUntil": "2026-11-28",
+      "validFrom": "2026-11-29",
+      "validUntil": "2026-11-29",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-11-28",
-      "validUntil": "2026-11-28",
+      "validFrom": "2026-11-29",
+      "validUntil": "2026-11-29",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-11-28T13:44:38.755Z",
+   "fetchedAt": "2026-11-29T13:51:19.250Z",
    "stale": false,
    "products": {
     "ui": {
