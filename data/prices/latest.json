@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-11-29T13:51:19.250Z",
+ "generatedAt": "2026-11-30T16:18:22.198Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-11-29T13:51:19.250Z",
+   "fetchedAt": "2026-11-30T16:18:22.198Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-11-29T13:51:19.250Z",
+   "fetchedAt": "2026-11-30T16:18:22.198Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-11-29T13:51:19.250Z",
+   "fetchedAt": "2026-11-30T16:18:22.198Z",
    "stale": false,
    "products": {
     "ui": {
@@ -405,7 +405,7 @@
      "title": "Jumbo Tempeh Naturel 395g",
      "packAmount": 395,
      "packUnit": "g",
-     "price": 2.29
+     "price": 1.99
     },
     "vega-gehakt": {
      "store": "jumbo",
@@ -658,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-11-29",
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-11-30",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-11-29",
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-11-30",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-11-29T13:51:19.250Z",
+   "fetchedAt": "2026-11-30T16:18:22.198Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1003,14 +1003,7 @@
      "title": "Boerenkool",
      "packAmount": 450,
      "packUnit": "g",
-     "price": 0.99,
-     "offer": {
-      "kind": "price",
-      "price": 0.79,
-      "validFrom": "2026-11-23",
-      "validUntil": "2026-11-29",
-      "label": "van 0,99 voor 0,79"
-     }
+     "price": 0.99
     },
     "andijvie": {
      "store": "aldi",
@@ -1018,7 +1011,14 @@
      "title": "Gesneden andijvie",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.65
+     "price": 1.69,
+     "offer": {
+      "kind": "price",
+      "price": 1.39,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "label": "van 1,69 voor 1,39"
+     }
     },
     "zoete-aardappel": {
      "store": "aldi",
@@ -1034,14 +1034,7 @@
      "title": "Kruimige aardappelen",
      "packAmount": 10000,
      "packUnit": "g",
-     "price": 9.98,
-     "offer": {
-      "kind": "price",
-      "price": 4.99,
-      "validFrom": "2026-11-23",
-      "validUntil": "2026-11-29",
-      "label": "van 9,98 voor 4,99"
-     }
+     "price": 4.99
     },
     "krieltjes": {
      "store": "aldi",
@@ -1089,14 +1082,7 @@
      "title": "Bosui",
      "packAmount": 120,
      "packUnit": "g",
-     "price": 0.89,
-     "offer": {
-      "kind": "price",
-      "price": 0.59,
-      "validFrom": "2026-11-23",
-      "validUntil": "2026-11-29",
-      "label": "van 0,89 voor 0,59"
-     }
+     "price": 0.89
     },
     "koriander": {
      "store": "aldi",
@@ -1168,14 +1154,7 @@
      "title": "Slagersrookworst",
      "packAmount": 275,
      "packUnit": "g",
-     "price": 2.69,
-     "offer": {
-      "kind": "price",
-      "price": 1.99,
-      "validFrom": "2026-11-23",
-      "validUntil": "2026-11-29",
-      "label": "van 2,69 voor 1,99"
-     }
+     "price": 2.69
     },
     "biefstuk": {
      "store": "aldi",
@@ -1371,11 +1350,18 @@
     },
     "gnocchi": {
      "store": "aldi",
-     "name": "Gnocchi",
-     "title": "Gnocchi",
-     "packAmount": 400,
+     "name": "Tagliatelle of gnocchi",
+     "title": "Tagliatelle of gnocchi",
+     "packAmount": 600,
      "packUnit": "g",
-     "price": 1.99
+     "price": 1.79,
+     "offer": {
+      "kind": "price",
+      "price": 1.49,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "label": "van 1,79 voor 1,49"
+     }
     },
     "cashew": {
      "store": "aldi",
