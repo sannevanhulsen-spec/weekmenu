@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-11-30T16:18:22.198Z",
+ "generatedAt": "2026-12-01T23:16:51.589Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-11-30T16:18:22.198Z",
+   "fetchedAt": "2026-12-01T23:16:51.589Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-11-30T16:18:22.198Z",
+   "fetchedAt": "2026-12-01T23:16:51.589Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-11-30T16:18:22.198Z",
+   "fetchedAt": "2026-12-01T23:16:51.589Z",
    "stale": false,
    "products": {
     "ui": {
@@ -85,7 +85,14 @@
      "title": "Jumbo Broccoli 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.35
+     "price": 1.35,
+     "offer": {
+      "kind": "price",
+      "price": 1.19,
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-08",
+      "label": "voor 1,19"
+     }
     },
     "bloemkool": {
      "store": "jumbo",
@@ -109,7 +116,14 @@
      "title": "Jumbo Sperziebonen 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 2.19
+     "price": 2.19,
+     "offer": {
+      "kind": "price",
+      "price": 1.99,
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-08",
+      "label": "voor 1,99"
+     }
     },
     "champignons": {
      "store": "jumbo",
@@ -189,7 +203,15 @@
      "title": "Jumbo Gesneden Andijvie 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.89
+     "price": 1.89,
+     "offer": {
+      "kind": "multi",
+      "buy": 2,
+      "pay": 1,
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-08",
+      "label": "1+1 gratis"
+     }
     },
     "zoete-aardappel": {
      "store": "jumbo",
@@ -205,15 +227,7 @@
      "title": "Jumbo Aardappelen Vastkokend 3 kg",
      "packAmount": 3000,
      "packUnit": "g",
-     "price": 3.85,
-     "offer": {
-      "kind": "multi",
-      "buy": 2,
-      "pay": 1,
-      "validFrom": "2026-11-25",
-      "validUntil": "2026-12-01",
-      "label": "1+1 gratis"
-     }
+     "price": 3.85
     },
     "krieltjes": {
      "store": "jumbo",
@@ -413,7 +427,15 @@
      "title": "Jumbo Plantaardig Gehakte Stukjes Vers 300 g",
      "packAmount": 300,
      "packUnit": "g",
-     "price": 3.59
+     "price": 3.59,
+     "offer": {
+      "kind": "bundle",
+      "count": 2,
+      "price": 6.99,
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-08",
+      "label": "2 voor 6,99"
+     }
     },
     "melk": {
      "store": "jumbo",
@@ -589,7 +611,15 @@
      "title": "Knorr Wraps Tomaten 6 stuks",
      "packAmount": 240,
      "packUnit": "g",
-     "price": 2.89
+     "price": 2.89,
+     "offer": {
+      "kind": "multi",
+      "buy": 2,
+      "pay": 1.5,
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-08",
+      "label": "2e halve prijs"
+     }
     },
     "gnocchi": {
      "store": "jumbo",
@@ -658,8 +688,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-11-30",
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-02",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +704,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-11-30",
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-02",
       "label": "3+1 gratis"
      }
     },
@@ -689,11 +719,11 @@
     },
     "tonijn": {
      "store": "jumbo",
-     "name": "Tonijnstukken in water 3x160g",
-     "title": "Tonijnstukken in water 3x160g",
-     "packAmount": 480,
+     "name": "Jumbo Tonijnstukken in Water 160 g",
+     "title": "Jumbo Tonijnstukken in Water 160 g",
+     "packAmount": 160,
      "packUnit": "g",
-     "price": 6.27
+     "price": 2.09
     },
     "pesto": {
      "store": "jumbo",
@@ -866,7 +896,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-11-30T16:18:22.198Z",
+   "fetchedAt": "2026-12-01T23:16:51.589Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1522,6 +1552,14 @@
      "packAmount": 1000,
      "packUnit": "ml",
      "price": 0.49
+    },
+    "sojasaus": {
+     "store": "aldi",
+     "name": "Sojasaus",
+     "title": "Sojasaus",
+     "packAmount": 250,
+     "packUnit": "ml",
+     "price": 1.87
     },
     "ketjap": {
      "store": "aldi",
