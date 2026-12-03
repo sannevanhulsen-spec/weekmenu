@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-01T23:16:51.589Z",
+ "generatedAt": "2026-12-03T04:25:31.509Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-01T23:16:51.589Z",
+   "fetchedAt": "2026-12-03T04:25:31.509Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-01T23:16:51.589Z",
+   "fetchedAt": "2026-12-03T04:25:31.509Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
    "fetchedAt": "2026-12-01T23:16:51.589Z",
-   "stale": false,
+   "stale": true,
    "products": {
     "ui": {
      "store": "jumbo",
@@ -896,7 +896,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-01T23:16:51.589Z",
+   "fetchedAt": "2026-12-03T04:25:31.509Z",
    "stale": false,
    "products": {
     "ui": {
@@ -953,7 +953,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.49
+     "price": 1.99
     },
     "spinazie": {
      "store": "aldi",
@@ -994,6 +994,14 @@
      "packAmount": 250,
      "packUnit": "g",
      "price": 0.92
+    },
+    "komkommer": {
+     "store": "aldi",
+     "name": "Mini-komkommers",
+     "title": "Mini-komkommers",
+     "packAmount": 500,
+     "packUnit": "g",
+     "price": 1.49
     },
     "sla": {
      "store": "aldi",
@@ -1467,11 +1475,11 @@
     },
     "tonijn": {
      "store": "aldi",
-     "name": "Tonijn 5-pack",
-     "title": "Tonijn 5-pack",
-     "packAmount": 725,
+     "name": "Tonijnfilet",
+     "title": "Tonijnfilet",
+     "packAmount": 120,
      "packUnit": "g",
-     "price": 5.99
+     "price": 2.49
     },
     "pesto": {
      "store": "aldi",
@@ -1503,7 +1511,14 @@
      "title": "Zachte pepernoten",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 1.19
+     "price": 1.19,
+     "offer": {
+      "kind": "price",
+      "price": 0.59,
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-06",
+      "label": "van 1,19 voor 0,59"
+     }
     },
     "paprikapoeder": {
      "store": "aldi",
@@ -1535,7 +1550,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.49
+     "price": 1.99
     },
     "honing": {
      "store": "aldi",
