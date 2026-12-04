@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-03T04:25:31.509Z",
+ "generatedAt": "2026-12-04T05:37:56.871Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-03T04:25:31.509Z",
+   "fetchedAt": "2026-12-04T05:37:56.871Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-03T04:25:31.509Z",
+   "fetchedAt": "2026-12-04T05:37:56.871Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-01T23:16:51.589Z",
-   "stale": true,
+   "fetchedAt": "2026-12-04T05:37:56.871Z",
+   "stale": false,
    "products": {
     "ui": {
      "store": "jumbo",
@@ -81,18 +81,11 @@
     },
     "broccoli": {
      "store": "jumbo",
-     "name": "Jumbo Broccoli 500 g",
-     "title": "Jumbo Broccoli 500 g",
+     "name": "Jumbo Biologische Broccoli",
+     "title": "Jumbo Biologische Broccoli",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.35,
-     "offer": {
-      "kind": "price",
-      "price": 1.19,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-08",
-      "label": "voor 1,19"
-     }
+     "price": 2.59
     },
     "bloemkool": {
      "store": "jumbo",
@@ -112,18 +105,11 @@
     },
     "sperziebonen": {
      "store": "jumbo",
-     "name": "Jumbo Sperziebonen 500 g",
-     "title": "Jumbo Sperziebonen 500 g",
-     "packAmount": 500,
+     "name": "Jumbo Sperziebonen Biologisch 400 g",
+     "title": "Jumbo Sperziebonen Biologisch 400 g",
+     "packAmount": 400,
      "packUnit": "g",
-     "price": 2.19,
-     "offer": {
-      "kind": "price",
-      "price": 1.99,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-08",
-      "label": "voor 1,99"
-     }
+     "price": 2.79
     },
     "champignons": {
      "store": "jumbo",
@@ -271,8 +257,8 @@
     },
     "rode-peper": {
      "store": "jumbo",
-     "name": "Jumbo Rode Pepers Mild 2 Stuks",
-     "title": "Jumbo Rode Pepers Mild 2 Stuks",
+     "name": "Jumbo Rode Peper Mild 2 Stuks",
+     "title": "Jumbo Rode Peper Mild 2 Stuks",
      "packAmount": 2,
      "packUnit": "stuk",
      "price": 1.09
@@ -307,7 +293,7 @@
      "title": "Jumbo Biologische Appels 1 kg",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 4.39
+     "price": 4.79
     },
     "pompoen": {
      "store": "jumbo",
@@ -387,7 +373,7 @@
      "title": "Jumbo Wilde Zalmfilet 2 x 125 g",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 3.39
+     "price": 3.19
     },
     "kabeljauw": {
      "store": "jumbo",
@@ -411,7 +397,7 @@
      "title": "Jumbo Tofu Naturel 375g",
      "packAmount": 375,
      "packUnit": "g",
-     "price": 1.4
+     "price": 1.44
     },
     "tempeh": {
      "store": "jumbo",
@@ -559,11 +545,11 @@
     },
     "rijst": {
      "store": "jumbo",
-     "name": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
-     "title": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
-     "packAmount": 1000,
+     "name": "Jumbo Basmatirijst 4,5 kg",
+     "title": "Jumbo Basmatirijst 4,5 kg",
+     "packAmount": 4500,
      "packUnit": "g",
-     "price": 0.47
+     "price": 7.35
     },
     "risottorijst": {
      "store": "jumbo",
@@ -571,7 +557,7 @@
      "title": "Jumbo Risotto rijst Arborio 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.94
+     "price": 1.95
     },
     "couscous": {
      "store": "jumbo",
@@ -635,7 +621,7 @@
      "title": "Jumbo's Taco Kruidenmix 15 g",
      "packAmount": 15,
      "packUnit": "g",
-     "price": 0.59
+     "price": 0.85
     },
     "tomatenblokjes": {
      "store": "jumbo",
@@ -667,7 +653,7 @@
      "title": "Jumbo Kokosmelk 18% Vet 400 ml",
      "packAmount": 400,
      "packUnit": "ml",
-     "price": 2.19
+     "price": 2.35
     },
     "mais": {
      "store": "jumbo",
@@ -688,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-02",
+      "validFrom": "2026-12-04",
+      "validUntil": "2026-12-04",
       "label": "3+1 gratis"
      }
     },
@@ -704,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-02",
+      "validFrom": "2026-12-04",
+      "validUntil": "2026-12-04",
       "label": "3+1 gratis"
      }
     },
@@ -737,7 +723,7 @@
       "count": 3,
       "price": 6,
       "validFrom": "2026-11-25",
-      "validUntil": "2026-12-22",
+      "validUntil": "2026-12-29",
       "label": "3 voor 6,00"
      }
     },
@@ -769,7 +755,7 @@
       "count": 2,
       "price": 5,
       "validFrom": "2026-01-01",
-      "validUntil": "2026-12-22",
+      "validUntil": "2026-12-29",
       "label": "2 voor 5,00"
      }
     },
@@ -823,11 +809,11 @@
     },
     "azijn": {
      "store": "jumbo",
-     "name": "Jumbo Witte Natuurazijn 6 x 1,5L",
-     "title": "Jumbo Witte Natuurazijn 6 x 1,5L",
-     "packAmount": 9000,
+     "name": "Jumbo Witte Natuurazijn 1,5L",
+     "title": "Jumbo Witte Natuurazijn 1,5L",
+     "packAmount": 1500,
      "packUnit": "ml",
-     "price": 5.09
+     "price": 0.99
     },
     "sojasaus": {
      "store": "jumbo",
@@ -896,7 +882,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-03T04:25:31.509Z",
+   "fetchedAt": "2026-12-04T05:37:56.871Z",
    "stale": false,
    "products": {
     "ui": {
@@ -953,7 +939,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.99
+     "price": 2.05
     },
     "spinazie": {
      "store": "aldi",
@@ -1222,7 +1208,7 @@
      "store": "aldi",
      "name": "Cocktailgarnalen",
      "title": "Cocktailgarnalen",
-     "packAmount": 400,
+     "packAmount": 375,
      "packUnit": "g",
      "price": 5.47
     },
@@ -1550,7 +1536,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.99
+     "price": 2.05
     },
     "honing": {
      "store": "aldi",
