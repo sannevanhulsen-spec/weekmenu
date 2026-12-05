@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-04T05:37:56.871Z",
+ "generatedAt": "2026-12-05T13:53:22.062Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-04T05:37:56.871Z",
+   "fetchedAt": "2026-12-05T13:53:22.062Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-04T05:37:56.871Z",
+   "fetchedAt": "2026-12-05T13:53:22.062Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-04T05:37:56.871Z",
+   "fetchedAt": "2026-12-05T13:53:22.062Z",
    "stale": false,
    "products": {
     "ui": {
@@ -545,11 +545,11 @@
     },
     "rijst": {
      "store": "jumbo",
-     "name": "Jumbo Basmatirijst 4,5 kg",
-     "title": "Jumbo Basmatirijst 4,5 kg",
-     "packAmount": 4500,
+     "name": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
+     "title": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
+     "packAmount": 1000,
      "packUnit": "g",
-     "price": 7.35
+     "price": 0.47
     },
     "risottorijst": {
      "store": "jumbo",
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-04",
-      "validUntil": "2026-12-04",
+      "validFrom": "2026-12-05",
+      "validUntil": "2026-12-05",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-04",
-      "validUntil": "2026-12-04",
+      "validFrom": "2026-12-05",
+      "validUntil": "2026-12-05",
       "label": "3+1 gratis"
      }
     },
@@ -882,7 +882,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-04T05:37:56.871Z",
+   "fetchedAt": "2026-12-05T13:53:22.062Z",
    "stale": false,
    "products": {
     "ui": {
