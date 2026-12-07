@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-06T14:00:21.857Z",
+ "generatedAt": "2026-12-07T16:27:24.353Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-06T14:00:21.857Z",
+   "fetchedAt": "2026-12-07T16:27:24.353Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-06T14:00:21.857Z",
+   "fetchedAt": "2026-12-07T16:27:24.353Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-06T14:00:21.857Z",
+   "fetchedAt": "2026-12-07T16:27:24.353Z",
    "stale": false,
    "products": {
     "ui": {
@@ -381,7 +381,7 @@
      "title": "Jumbo Kabeljauwfilet Naturel 2 Stuks ca. 260 g",
      "packAmount": 260,
      "packUnit": "g",
-     "price": 8.83
+     "price": 9.35
     },
     "garnalen": {
      "store": "jumbo",
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-06",
-      "validUntil": "2026-12-06",
+      "validFrom": "2026-12-07",
+      "validUntil": "2026-12-07",
       "label": "3+1 gratis"
      }
     },
@@ -690,18 +690,26 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-06",
-      "validUntil": "2026-12-06",
+      "validFrom": "2026-12-07",
+      "validUntil": "2026-12-07",
       "label": "3+1 gratis"
      }
     },
     "zwarte-bonen": {
      "store": "jumbo",
-     "name": "Jumbo Zwarte Bonen 400 g",
-     "title": "Jumbo Zwarte Bonen 400 g",
-     "packAmount": 400,
+     "name": "Jumbo Biologische Zwarte Bonen 405 g",
+     "title": "Jumbo Biologische Zwarte Bonen 405 g",
+     "packAmount": 405,
      "packUnit": "g",
-     "price": 0.9
+     "price": 1.29,
+     "offer": {
+      "kind": "multi",
+      "buy": 4,
+      "pay": 3,
+      "validFrom": "2026-12-07",
+      "validUntil": "2026-12-07",
+      "label": "3+1 gratis"
+     }
     },
     "tonijn": {
      "store": "jumbo",
@@ -882,7 +890,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-06T14:00:21.857Z",
+   "fetchedAt": "2026-12-07T16:27:24.353Z",
    "stale": false,
    "products": {
     "ui": {
@@ -939,7 +947,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.05
+     "price": 1.99
     },
     "spinazie": {
      "store": "aldi",
@@ -955,7 +963,7 @@
      "title": "Sperziebonen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.79
+     "price": 1.89
     },
     "champignons": {
      "store": "aldi",
@@ -995,7 +1003,7 @@
      "title": "IJsbergsla",
      "packAmount": 200,
      "packUnit": "g",
-     "price": 0.99
+     "price": 1.19
     },
     "rucola": {
      "store": "aldi",
@@ -1035,14 +1043,7 @@
      "title": "Gesneden andijvie",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.69,
-     "offer": {
-      "kind": "price",
-      "price": 1.39,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "label": "van 1,69 voor 1,39"
-     }
+     "price": 1.79
     },
     "zoete-aardappel": {
      "store": "aldi",
@@ -1082,7 +1083,14 @@
      "title": "Citroenen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.49
+     "price": 1.49,
+     "offer": {
+      "kind": "price",
+      "price": 1.19,
+      "validFrom": "2026-12-07",
+      "validUntil": "2026-12-13",
+      "label": "van 1,49 voor 1,19"
+     }
     },
     "limoen": {
      "store": "aldi",
@@ -1258,7 +1266,7 @@
      "title": "Roomboter",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 0.98
+     "price": 0.99
     },
     "ei": {
      "store": "aldi",
@@ -1282,7 +1290,7 @@
      "title": "Mozzarella",
      "packAmount": 125,
      "packUnit": "g",
-     "price": 0.86
+     "price": 0.89
     },
     "parmezaan": {
      "store": "aldi",
@@ -1314,7 +1322,7 @@
      "title": "Penne",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 0.63
+     "price": 0.69
     },
     "macaroni": {
      "store": "aldi",
@@ -1378,14 +1386,7 @@
      "title": "Tagliatelle of gnocchi",
      "packAmount": 600,
      "packUnit": "g",
-     "price": 1.79,
-     "offer": {
-      "kind": "price",
-      "price": 1.49,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "label": "van 1,79 voor 1,49"
-     }
+     "price": 1.79
     },
     "cashew": {
      "store": "aldi",
@@ -1493,18 +1494,11 @@
     },
     "peper": {
      "store": "aldi",
-     "name": "Zachte pepernoten",
-     "title": "Zachte pepernoten",
-     "packAmount": 250,
+     "name": "Pepermunt",
+     "title": "Pepermunt",
+     "packAmount": 200,
      "packUnit": "g",
-     "price": 1.19,
-     "offer": {
-      "kind": "price",
-      "price": 0.59,
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-06",
-      "label": "van 1,19 voor 0,59"
-     }
+     "price": 0.99
     },
     "paprikapoeder": {
      "store": "aldi",
@@ -1536,7 +1530,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.05
+     "price": 1.99
     },
     "honing": {
      "store": "aldi",
@@ -1576,7 +1570,7 @@
      "title": "Sambal",
      "packAmount": 550,
      "packUnit": "g",
-     "price": 1.63
+     "price": 1.95
     },
     "mosterd": {
      "store": "aldi",
