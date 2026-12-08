@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-07T16:27:24.353Z",
+ "generatedAt": "2026-12-08T16:02:09.170Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-07T16:27:24.353Z",
+   "fetchedAt": "2026-12-08T16:02:09.170Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-07T16:27:24.353Z",
+   "fetchedAt": "2026-12-08T16:02:09.170Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-07T16:27:24.353Z",
+   "fetchedAt": "2026-12-08T16:02:09.170Z",
    "stale": false,
    "products": {
     "ui": {
@@ -129,11 +129,11 @@
     },
     "cherrytomaten": {
      "store": "jumbo",
-     "name": "Jumbo Cherry Tomaten 250 g",
-     "title": "Jumbo Cherry Tomaten 250 g",
-     "packAmount": 250,
+     "name": "Jumbo Cherry Tomaten 400 g",
+     "title": "Jumbo Cherry Tomaten 400 g",
+     "packAmount": 400,
      "packUnit": "g",
-     "price": 0.99
+     "price": 3.98
     },
     "komkommer": {
      "store": "jumbo",
@@ -213,7 +213,7 @@
      "title": "Jumbo Aardappelen Vastkokend 3 kg",
      "packAmount": 3000,
      "packUnit": "g",
-     "price": 3.85
+     "price": 3.99
     },
     "krieltjes": {
      "store": "jumbo",
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-07",
-      "validUntil": "2026-12-07",
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-08",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-07",
-      "validUntil": "2026-12-07",
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-08",
       "label": "3+1 gratis"
      }
     },
@@ -706,8 +706,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-07",
-      "validUntil": "2026-12-07",
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-08",
       "label": "3+1 gratis"
      }
     },
@@ -890,7 +890,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-07T16:27:24.353Z",
+   "fetchedAt": "2026-12-08T16:02:09.170Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1270,11 +1270,11 @@
     },
     "ei": {
      "store": "aldi",
-     "name": "Vrije-uitloopeieren",
-     "title": "Vrije-uitloopeieren",
-     "packAmount": 6,
+     "name": "Scharreleieren",
+     "title": "Scharreleieren",
+     "packAmount": 12,
      "packUnit": "stuk",
-     "price": 1.49
+     "price": 3.29
     },
     "feta": {
      "store": "aldi",
@@ -1314,7 +1314,7 @@
      "title": "Spaghetti",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 0.35
+     "price": 0.39
     },
     "penne": {
      "store": "aldi",
