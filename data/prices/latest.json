@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-08T16:02:09.170Z",
+ "generatedAt": "2026-12-09T18:32:42.931Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-08T16:02:09.170Z",
+   "fetchedAt": "2026-12-09T18:32:42.931Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-08T16:02:09.170Z",
+   "fetchedAt": "2026-12-09T18:32:42.931Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-08T16:02:09.170Z",
+   "fetchedAt": "2026-12-09T18:32:42.931Z",
    "stale": false,
    "products": {
     "ui": {
@@ -81,11 +81,11 @@
     },
     "broccoli": {
      "store": "jumbo",
-     "name": "Jumbo Biologische Broccoli",
-     "title": "Jumbo Biologische Broccoli",
+     "name": "Jumbo Broccoli 500 g",
+     "title": "Jumbo Broccoli 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 2.59
+     "price": 1.35
     },
     "bloemkool": {
      "store": "jumbo",
@@ -105,11 +105,11 @@
     },
     "sperziebonen": {
      "store": "jumbo",
-     "name": "Jumbo Sperziebonen Biologisch 400 g",
-     "title": "Jumbo Sperziebonen Biologisch 400 g",
-     "packAmount": 400,
+     "name": "Jumbo Sperziebonen 500 g",
+     "title": "Jumbo Sperziebonen 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 2.79
+     "price": 2.19
     },
     "champignons": {
      "store": "jumbo",
@@ -189,15 +189,7 @@
      "title": "Jumbo Gesneden Andijvie 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.89,
-     "offer": {
-      "kind": "multi",
-      "buy": 2,
-      "pay": 1,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-08",
-      "label": "1+1 gratis"
-     }
+     "price": 1.89
     },
     "zoete-aardappel": {
      "store": "jumbo",
@@ -233,11 +225,11 @@
     },
     "citroen": {
      "store": "jumbo",
-     "name": "Jumbo Citroenen 500 g",
-     "title": "Jumbo Citroenen 500 g",
-     "packAmount": 500,
+     "name": "Jumbo Citroengras 100 g",
+     "title": "Jumbo Citroengras 100 g",
+     "packAmount": 100,
      "packUnit": "g",
-     "price": 1.65
+     "price": 3.55
     },
     "limoen": {
      "store": "jumbo",
@@ -413,15 +405,7 @@
      "title": "Jumbo Plantaardig Gehakte Stukjes Vers 300 g",
      "packAmount": 300,
      "packUnit": "g",
-     "price": 3.59,
-     "offer": {
-      "kind": "bundle",
-      "count": 2,
-      "price": 6.99,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-08",
-      "label": "2 voor 6,99"
-     }
+     "price": 3.59
     },
     "melk": {
      "store": "jumbo",
@@ -597,15 +581,7 @@
      "title": "Knorr Wraps Tomaten 6 stuks",
      "packAmount": 240,
      "packUnit": "g",
-     "price": 2.89,
-     "offer": {
-      "kind": "multi",
-      "buy": 2,
-      "pay": 1.5,
-      "validFrom": "2026-12-02",
-      "validUntil": "2026-12-08",
-      "label": "2e halve prijs"
-     }
+     "price": 2.89
     },
     "gnocchi": {
      "store": "jumbo",
@@ -674,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-08",
+      "validFrom": "2026-12-09",
+      "validUntil": "2026-12-09",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-08",
+      "validFrom": "2026-12-09",
+      "validUntil": "2026-12-09",
       "label": "3+1 gratis"
      }
     },
@@ -706,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-08",
+      "validFrom": "2026-12-09",
+      "validUntil": "2026-12-09",
       "label": "3+1 gratis"
      }
     },
@@ -731,7 +707,7 @@
       "count": 3,
       "price": 6,
       "validFrom": "2026-11-25",
-      "validUntil": "2026-12-29",
+      "validUntil": "2027-01-05",
       "label": "3 voor 6,00"
      }
     },
@@ -762,8 +738,8 @@
       "kind": "bundle",
       "count": 2,
       "price": 5,
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-29",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-01-05",
       "label": "2 voor 5,00"
      }
     },
@@ -890,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-08T16:02:09.170Z",
+   "fetchedAt": "2026-12-09T18:32:42.931Z",
    "stale": false,
    "products": {
     "ui": {
