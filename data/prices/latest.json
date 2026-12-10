@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-09T18:32:42.931Z",
+ "generatedAt": "2026-12-10T20:22:39.724Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-09T18:32:42.931Z",
+   "fetchedAt": "2026-12-10T20:22:39.724Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-09T18:32:42.931Z",
+   "fetchedAt": "2026-12-10T20:22:39.724Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-09T18:32:42.931Z",
+   "fetchedAt": "2026-12-10T20:22:39.724Z",
    "stale": false,
    "products": {
     "ui": {
@@ -21,7 +21,7 @@
      "title": "Jumbo Gele Uien Extra Groot 2 kg",
      "packAmount": 2000,
      "packUnit": "g",
-     "price": 1.75
+     "price": 1.99
     },
     "rode-ui": {
      "store": "jumbo",
@@ -69,7 +69,7 @@
      "title": "Jumbo Biologische Courgette 1 Stuk",
      "packAmount": 1,
      "packUnit": "stuk",
-     "price": 1.29
+     "price": 1.39
     },
     "aubergine": {
      "store": "jumbo",
@@ -77,7 +77,7 @@
      "title": "Jumbo Biologisch Aubergine 1 Stuk",
      "packAmount": 1,
      "packUnit": "stuk",
-     "price": 1.69
+     "price": 1.79
     },
     "broccoli": {
      "store": "jumbo",
@@ -85,7 +85,7 @@
      "title": "Jumbo Broccoli 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.35
+     "price": 1.29
     },
     "bloemkool": {
      "store": "jumbo",
@@ -93,7 +93,7 @@
      "title": "Jumbo Roosjesbloemkool 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.59
+     "price": 2.69
     },
     "spinazie": {
      "store": "jumbo",
@@ -157,7 +157,7 @@
      "title": "Jumbo Rucola 150 g",
      "packAmount": 150,
      "packUnit": "g",
-     "price": 1.79
+     "price": 1.85
     },
     "spitskool": {
      "store": "jumbo",
@@ -293,7 +293,7 @@
      "title": "Jumbo Stukjes Pompoen 450 g",
      "packAmount": 450,
      "packUnit": "g",
-     "price": 1.89
+     "price": 1.99
     },
     "tauge": {
      "store": "jumbo",
@@ -501,7 +501,7 @@
      "title": "Jumbo Spaghetti Vlugkokend 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 0.32
+     "price": 0.45
     },
     "penne": {
      "store": "jumbo",
@@ -533,7 +533,7 @@
      "title": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 0.47
+     "price": 0.59
     },
     "risottorijst": {
      "store": "jumbo",
@@ -601,11 +601,11 @@
     },
     "tomatenblokjes": {
      "store": "jumbo",
-     "name": "Jumbo Tomatenblokjes 400 g",
-     "title": "Jumbo Tomatenblokjes 400 g",
-     "packAmount": 400,
+     "name": "Jumbo tomatenblokjes 3 x 400g",
+     "title": "Jumbo tomatenblokjes 3 x 400g",
+     "packAmount": 1200,
      "packUnit": "g",
-     "price": 0.33
+     "price": 1.05
     },
     "passata": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-09",
-      "validUntil": "2026-12-09",
+      "validFrom": "2026-12-10",
+      "validUntil": "2026-12-10",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-09",
-      "validUntil": "2026-12-09",
+      "validFrom": "2026-12-10",
+      "validUntil": "2026-12-10",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-09",
-      "validUntil": "2026-12-09",
+      "validFrom": "2026-12-10",
+      "validUntil": "2026-12-10",
       "label": "3+1 gratis"
      }
     },
@@ -717,7 +717,7 @@
      "title": "Jumbo Olijfolie Classico 1 L",
      "packAmount": 1000,
      "packUnit": "ml",
-     "price": 7.65
+     "price": 7.99
     },
     "zout": {
      "store": "jumbo",
@@ -781,7 +781,7 @@
      "title": "Jumbo Roosjesbloemkool 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.59
+     "price": 2.69
     },
     "honing": {
      "store": "jumbo",
@@ -805,7 +805,7 @@
      "title": "Jumbo Sojasaus 150 ml",
      "packAmount": 150,
      "packUnit": "ml",
-     "price": 1.49
+     "price": 1.13
     },
     "ketjap": {
      "store": "jumbo",
@@ -861,12 +861,12 @@
      "title": "Jumbo Doperwten 680 g",
      "packAmount": 680,
      "packUnit": "g",
-     "price": 0.79
+     "price": 0.99
     }
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-09T18:32:42.931Z",
+   "fetchedAt": "2026-12-10T20:22:39.724Z",
    "stale": false,
    "products": {
     "ui": {
