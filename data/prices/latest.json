@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-10T20:22:39.724Z",
+ "generatedAt": "2026-12-11T21:32:27.979Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-10T20:22:39.724Z",
+   "fetchedAt": "2026-12-11T21:32:27.979Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-10T20:22:39.724Z",
+   "fetchedAt": "2026-12-11T21:32:27.979Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-10T20:22:39.724Z",
+   "fetchedAt": "2026-12-11T21:32:27.979Z",
    "stale": false,
    "products": {
     "ui": {
@@ -129,11 +129,11 @@
     },
     "cherrytomaten": {
      "store": "jumbo",
-     "name": "Jumbo Cherry Tomaten 400 g",
-     "title": "Jumbo Cherry Tomaten 400 g",
-     "packAmount": 400,
+     "name": "Jumbo Cherry Tomaten 250 g",
+     "title": "Jumbo Cherry Tomaten 250 g",
+     "packAmount": 250,
      "packUnit": "g",
-     "price": 3.98
+     "price": 0.99
     },
     "komkommer": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-10",
+      "validFrom": "2026-12-11",
+      "validUntil": "2026-12-11",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-10",
+      "validFrom": "2026-12-11",
+      "validUntil": "2026-12-11",
       "label": "3+1 gratis"
      }
     },
@@ -682,18 +682,18 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-10",
+      "validFrom": "2026-12-11",
+      "validUntil": "2026-12-11",
       "label": "3+1 gratis"
      }
     },
     "tonijn": {
      "store": "jumbo",
-     "name": "Jumbo Tonijnstukken in Water 160 g",
-     "title": "Jumbo Tonijnstukken in Water 160 g",
-     "packAmount": 160,
+     "name": "Tonijnstukken in water 3x160g",
+     "title": "Tonijnstukken in water 3x160g",
+     "packAmount": 480,
      "packUnit": "g",
-     "price": 2.09
+     "price": 6.27
     },
     "pesto": {
      "store": "jumbo",
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-10T20:22:39.724Z",
+   "fetchedAt": "2026-12-11T21:32:27.979Z",
    "stale": false,
    "products": {
     "ui": {
@@ -939,7 +939,7 @@
      "title": "Sperziebonen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.89
+     "price": 1.99
     },
     "champignons": {
      "store": "aldi",
@@ -955,7 +955,7 @@
      "title": "Cherrytomaten",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 0.92
+     "price": 0.95
     },
     "cherrytomaten": {
      "store": "aldi",
@@ -963,7 +963,7 @@
      "title": "Cherrytomaten",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 0.92
+     "price": 0.95
     },
     "komkommer": {
      "store": "aldi",
@@ -1003,7 +1003,7 @@
      "title": "Rode kool met appel",
      "packAmount": 720,
      "packUnit": "g",
-     "price": 0.29
+     "price": 0.39
     },
     "boerenkool": {
      "store": "aldi",
@@ -1178,7 +1178,7 @@
      "title": "Zalmfilets",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 4.75
+     "price": 4.49
     },
     "kabeljauw": {
      "store": "aldi",
@@ -1258,7 +1258,7 @@
      "title": "Feta",
      "packAmount": 200,
      "packUnit": "g",
-     "price": 1.75
+     "price": 1.65
     },
     "mozzarella": {
      "store": "aldi",
