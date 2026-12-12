@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-11T21:32:27.979Z",
+ "generatedAt": "2026-12-12T20:14:50.514Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-11T21:32:27.979Z",
+   "fetchedAt": "2026-12-12T20:14:50.514Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-11T21:32:27.979Z",
+   "fetchedAt": "2026-12-12T20:14:50.514Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-11T21:32:27.979Z",
+   "fetchedAt": "2026-12-12T20:14:50.514Z",
    "stale": false,
    "products": {
     "ui": {
@@ -21,7 +21,7 @@
      "title": "Jumbo Gele Uien Extra Groot 2 kg",
      "packAmount": 2000,
      "packUnit": "g",
-     "price": 1.99
+     "price": 1.89
     },
     "rode-ui": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-11",
+      "validFrom": "2026-12-12",
+      "validUntil": "2026-12-12",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-11",
+      "validFrom": "2026-12-12",
+      "validUntil": "2026-12-12",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-11",
+      "validFrom": "2026-12-12",
+      "validUntil": "2026-12-12",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-11T21:32:27.979Z",
+   "fetchedAt": "2026-12-12T20:14:50.514Z",
    "stale": false,
    "products": {
     "ui": {
