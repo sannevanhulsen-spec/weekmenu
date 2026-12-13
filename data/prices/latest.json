@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-12T20:14:50.514Z",
+ "generatedAt": "2026-12-13T19:35:30.232Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-12T20:14:50.514Z",
+   "fetchedAt": "2026-12-13T19:35:30.232Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-12T20:14:50.514Z",
+   "fetchedAt": "2026-12-13T19:35:30.232Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-12T20:14:50.514Z",
+   "fetchedAt": "2026-12-13T19:35:30.232Z",
    "stale": false,
    "products": {
     "ui": {
@@ -209,11 +209,11 @@
     },
     "krieltjes": {
      "store": "jumbo",
-     "name": "Jumbo Minikrieltjes 600 g",
-     "title": "Jumbo Minikrieltjes 600 g",
-     "packAmount": 600,
+     "name": "Jumbo Krieltjes 1KG",
+     "title": "Jumbo Krieltjes 1KG",
+     "packAmount": 1000,
      "packUnit": "g",
-     "price": 1.25
+     "price": 2.29
     },
     "avocado": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-12",
-      "validUntil": "2026-12-12",
+      "validFrom": "2026-12-13",
+      "validUntil": "2026-12-13",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-12",
-      "validUntil": "2026-12-12",
+      "validFrom": "2026-12-13",
+      "validUntil": "2026-12-13",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-12",
-      "validUntil": "2026-12-12",
+      "validFrom": "2026-12-13",
+      "validUntil": "2026-12-13",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-12T20:14:50.514Z",
+   "fetchedAt": "2026-12-13T19:35:30.232Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1166,11 +1166,11 @@
     },
     "biefstuk": {
      "store": "aldi",
-     "name": "Biefstuk",
-     "title": "Biefstuk",
-     "packAmount": 390,
+     "name": "Hollandse biefstuk",
+     "title": "Hollandse biefstuk",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 6.99
+     "price": 8.99
     },
     "zalm": {
      "store": "aldi",
