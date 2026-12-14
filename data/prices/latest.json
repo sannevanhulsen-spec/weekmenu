@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-13T19:35:30.232Z",
+ "generatedAt": "2026-12-14T21:45:29.705Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-13T19:35:30.232Z",
+   "fetchedAt": "2026-12-14T21:45:29.705Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-13T19:35:30.232Z",
+   "fetchedAt": "2026-12-14T21:45:29.705Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-13T19:35:30.232Z",
+   "fetchedAt": "2026-12-14T21:45:29.705Z",
    "stale": false,
    "products": {
     "ui": {
@@ -225,11 +225,11 @@
     },
     "citroen": {
      "store": "jumbo",
-     "name": "Jumbo Citroengras 100 g",
-     "title": "Jumbo Citroengras 100 g",
-     "packAmount": 100,
+     "name": "Jumbo Citroenen 500 g",
+     "title": "Jumbo Citroenen 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 3.55
+     "price": 1.65
     },
     "limoen": {
      "store": "jumbo",
@@ -545,11 +545,11 @@
     },
     "couscous": {
      "store": "jumbo",
-     "name": "Jumbo Biologisch Couscous 400 g",
-     "title": "Jumbo Biologisch Couscous 400 g",
+     "name": "Jumbo Couscous 400 g",
+     "title": "Jumbo Couscous 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.49
+     "price": 1.39
     },
     "quinoa": {
      "store": "jumbo",
@@ -589,7 +589,15 @@
      "title": "Jumbo's Verse Gnocchi 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.99
+     "price": 2.99,
+     "offer": {
+      "kind": "multi",
+      "buy": 2,
+      "pay": 1,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "label": "1+1 gratis"
+     }
     },
     "taco-kruiden": {
      "store": "jumbo",
@@ -625,8 +633,8 @@
     },
     "kokosmelk": {
      "store": "jumbo",
-     "name": "Jumbo Kokosmelk 18% Vet 400 ml",
-     "title": "Jumbo Kokosmelk 18% Vet 400 ml",
+     "name": "Jumbo Biologisch Light Kokosmelk 400ML",
+     "title": "Jumbo Biologisch Light Kokosmelk 400ML",
      "packAmount": 400,
      "packUnit": "ml",
      "price": 2.35
@@ -650,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-13",
-      "validUntil": "2026-12-13",
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-14",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-13",
-      "validUntil": "2026-12-13",
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-14",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-13",
-      "validUntil": "2026-12-13",
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-14",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +874,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-13T19:35:30.232Z",
+   "fetchedAt": "2026-12-14T21:45:29.705Z",
    "stale": false,
    "products": {
     "ui": {
@@ -923,7 +931,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.99
+     "price": 2.49
     },
     "spinazie": {
      "store": "aldi",
@@ -1059,14 +1067,7 @@
      "title": "Citroenen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.49,
-     "offer": {
-      "kind": "price",
-      "price": 1.19,
-      "validFrom": "2026-12-07",
-      "validUntil": "2026-12-13",
-      "label": "van 1,49 voor 1,19"
-     }
+     "price": 1.49
     },
     "limoen": {
      "store": "aldi",
@@ -1106,7 +1107,14 @@
      "title": "Appels",
      "packAmount": 6,
      "packUnit": "stuk",
-     "price": 2.99
+     "price": 2.99,
+     "offer": {
+      "kind": "price",
+      "price": 2.49,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "label": "van 2,99 voor 2,49"
+     }
     },
     "tauge": {
      "store": "aldi",
@@ -1178,7 +1186,7 @@
      "title": "Zalmfilets",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 4.49
+     "price": 4.59
     },
     "kabeljauw": {
      "store": "aldi",
@@ -1218,7 +1226,7 @@
      "title": "Verse halfvolle melk",
      "packAmount": 2000,
      "packUnit": "ml",
-     "price": 1.45
+     "price": 1.55
     },
     "kookroom": {
      "store": "aldi",
@@ -1378,7 +1386,7 @@
      "title": "Tomatenblokjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 0.33
+     "price": 0.39
     },
     "passata": {
      "store": "aldi",
@@ -1506,7 +1514,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.99
+     "price": 2.49
     },
     "honing": {
      "store": "aldi",
