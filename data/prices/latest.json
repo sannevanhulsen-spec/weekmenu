@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-16T00:48:43.994Z",
+ "generatedAt": "2026-12-16T15:41:15.128Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-16T00:48:43.994Z",
+   "fetchedAt": "2026-12-16T15:41:15.128Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-16T00:48:43.994Z",
+   "fetchedAt": "2026-12-16T15:41:15.128Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-16T00:48:43.994Z",
+   "fetchedAt": "2026-12-16T15:41:15.128Z",
    "stale": false,
    "products": {
     "ui": {
@@ -21,7 +21,7 @@
      "title": "Jumbo Gele Uien Extra Groot 2 kg",
      "packAmount": 2000,
      "packUnit": "g",
-     "price": 1.89
+     "price": 1.95
     },
     "rode-ui": {
      "store": "jumbo",
@@ -109,7 +109,7 @@
      "title": "Jumbo Sperziebonen 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 2.19
+     "price": 2.29
     },
     "champignons": {
      "store": "jumbo",
@@ -209,11 +209,11 @@
     },
     "krieltjes": {
      "store": "jumbo",
-     "name": "Jumbo Krieltjes 1KG",
-     "title": "Jumbo Krieltjes 1KG",
-     "packAmount": 1000,
+     "name": "Jumbo Minikrieltjes 450 g",
+     "title": "Jumbo Minikrieltjes 450 g",
+     "packAmount": 450,
      "packUnit": "g",
-     "price": 2.29
+     "price": 0.99
     },
     "avocado": {
      "store": "jumbo",
@@ -874,7 +874,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-16T00:48:43.994Z",
+   "fetchedAt": "2026-12-16T15:41:15.128Z",
    "stale": false,
    "products": {
     "ui": {
@@ -923,7 +923,7 @@
      "title": "Broccoli",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.15
+     "price": 1.19
     },
     "bloemkool": {
      "store": "aldi",
@@ -1152,9 +1152,9 @@
      "store": "aldi",
      "name": "Varkenshaas",
      "title": "Varkenshaas",
-     "packAmount": 500,
+     "packAmount": 650,
      "packUnit": "g",
-     "price": 6
+     "price": 5.79
     },
     "spekreepjes": {
      "store": "aldi",
@@ -1226,7 +1226,7 @@
      "title": "Verse halfvolle melk",
      "packAmount": 2000,
      "packUnit": "ml",
-     "price": 1.55
+     "price": 1.69
     },
     "kookroom": {
      "store": "aldi",
