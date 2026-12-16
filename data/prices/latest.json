@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-14T21:45:29.705Z",
+ "generatedAt": "2026-12-16T00:48:43.994Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-14T21:45:29.705Z",
+   "fetchedAt": "2026-12-16T00:48:43.994Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-14T21:45:29.705Z",
+   "fetchedAt": "2026-12-16T00:48:43.994Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-14T21:45:29.705Z",
+   "fetchedAt": "2026-12-16T00:48:43.994Z",
    "stale": false,
    "products": {
     "ui": {
@@ -325,7 +325,7 @@
      "title": "Jumbo Rundergehakt 1 Kg",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 10.45
+     "price": 10.39
     },
     "varkenshaas": {
      "store": "jumbo",
@@ -441,8 +441,8 @@
     },
     "boter": {
      "store": "jumbo",
-     "name": "Jumbo Roomboter Ongezouten 500 g",
-     "title": "Jumbo Roomboter Ongezouten 500 g",
+     "name": "Roomboter Ongezouten 500 g",
+     "title": "Roomboter Ongezouten 500 g",
      "packAmount": 500,
      "packUnit": "g",
      "price": 1.95
@@ -658,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-14",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-16",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-14",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-16",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-14",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-16",
       "label": "3+1 gratis"
      }
     },
@@ -729,8 +729,8 @@
     },
     "zout": {
      "store": "jumbo",
-     "name": "Jumbo Roomboter Ongezouten 500 g",
-     "title": "Jumbo Roomboter Ongezouten 500 g",
+     "name": "Roomboter Ongezouten 500 g",
+     "title": "Roomboter Ongezouten 500 g",
      "packAmount": 500,
      "packUnit": "g",
      "price": 1.95
@@ -874,7 +874,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-14T21:45:29.705Z",
+   "fetchedAt": "2026-12-16T00:48:43.994Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1039,11 +1039,11 @@
     },
     "aardappelen": {
      "store": "aldi",
-     "name": "Kruimige aardappelen",
-     "title": "Kruimige aardappelen",
-     "packAmount": 10000,
+     "name": "Krielaardappelen",
+     "title": "Krielaardappelen",
+     "packAmount": 1000,
      "packUnit": "g",
-     "price": 4.99
+     "price": 2.19
     },
     "krieltjes": {
      "store": "aldi",
@@ -1256,9 +1256,9 @@
      "store": "aldi",
      "name": "Scharreleieren",
      "title": "Scharreleieren",
-     "packAmount": 12,
+     "packAmount": 20,
      "packUnit": "stuk",
-     "price": 3.29
+     "price": 4.39
     },
     "feta": {
      "store": "aldi",
@@ -1275,6 +1275,14 @@
      "packAmount": 125,
      "packUnit": "g",
      "price": 0.89
+    },
+    "geraspte-kaas": {
+     "store": "aldi",
+     "name": "Geraspte kaas",
+     "title": "Geraspte kaas",
+     "packAmount": 150,
+     "packUnit": "g",
+     "price": 1.73
     },
     "parmezaan": {
      "store": "aldi",
