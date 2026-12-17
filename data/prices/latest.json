@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-16T15:41:15.128Z",
+ "generatedAt": "2026-12-17T11:18:30.082Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-16T15:41:15.128Z",
+   "fetchedAt": "2026-12-17T11:18:30.082Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-16T15:41:15.128Z",
+   "fetchedAt": "2026-12-17T11:18:30.082Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-16T15:41:15.128Z",
+   "fetchedAt": "2026-12-17T11:18:30.082Z",
    "stale": false,
    "products": {
     "ui": {
@@ -353,11 +353,19 @@
     },
     "biefstuk": {
      "store": "jumbo",
-     "name": "Jumbo Kogelbiefstuk 1 Stuk ca. 135 g",
-     "title": "Jumbo Kogelbiefstuk 1 Stuk ca. 135 g",
-     "packAmount": 135,
+     "name": "Jumbo Gourmet Mini Biefstuk 100 g",
+     "title": "Jumbo Gourmet Mini Biefstuk 100 g",
+     "packAmount": 100,
      "packUnit": "g",
-     "price": 4.99
+     "price": 3.29,
+     "offer": {
+      "kind": "bundle",
+      "count": 5,
+      "price": 10,
+      "validFrom": "2026-11-25",
+      "validUntil": "2027-01-12",
+      "label": "5 voor 10,00"
+     }
     },
     "zalm": {
      "store": "jumbo",
@@ -658,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-16",
-      "validUntil": "2026-12-16",
+      "validFrom": "2026-12-17",
+      "validUntil": "2026-12-17",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-16",
-      "validUntil": "2026-12-16",
+      "validFrom": "2026-12-17",
+      "validUntil": "2026-12-17",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +698,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-16",
-      "validUntil": "2026-12-16",
+      "validFrom": "2026-12-17",
+      "validUntil": "2026-12-17",
       "label": "3+1 gratis"
      }
     },
@@ -857,11 +865,11 @@
     },
     "pita": {
      "store": "jumbo",
-     "name": "Jumbo - Pita Broodjes - 10 Stuks",
-     "title": "Jumbo - Pita Broodjes - 10 Stuks",
-     "packAmount": 500,
+     "name": "Jumbo Pita Broodjes 4 Stuks",
+     "title": "Jumbo Pita Broodjes 4 Stuks",
+     "packAmount": 200,
      "packUnit": "g",
-     "price": 0.75
+     "price": 0.6
     },
     "doperwten": {
      "store": "jumbo",
@@ -874,7 +882,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-16T15:41:15.128Z",
+   "fetchedAt": "2026-12-17T11:18:30.082Z",
    "stale": false,
    "products": {
     "ui": {
@@ -884,14 +892,6 @@
      "packAmount": 5000,
      "packUnit": "g",
      "price": 2.89
-    },
-    "rode-ui": {
-     "store": "aldi",
-     "name": "Rode uien",
-     "title": "Rode uien",
-     "packAmount": 750,
-     "packUnit": "g",
-     "price": 0.89
     },
     "knoflook": {
      "store": "aldi",
@@ -1306,7 +1306,7 @@
      "title": "Spaghetti",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 0.39
+     "price": 0.45
     },
     "penne": {
      "store": "aldi",
