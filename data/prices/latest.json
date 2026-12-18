@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-17T11:18:30.082Z",
+ "generatedAt": "2026-12-18T10:51:22.730Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-17T11:18:30.082Z",
+   "fetchedAt": "2026-12-18T10:51:22.730Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-17T11:18:30.082Z",
+   "fetchedAt": "2026-12-18T10:51:22.730Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-17T11:18:30.082Z",
+   "fetchedAt": "2026-12-18T10:51:22.730Z",
    "stale": false,
    "products": {
     "ui": {
@@ -349,23 +349,15 @@
      "title": "Jumbo Runderrookworst 275 g",
      "packAmount": 275,
      "packUnit": "g",
-     "price": 3.99
+     "price": 3.73
     },
     "biefstuk": {
      "store": "jumbo",
-     "name": "Jumbo Gourmet Mini Biefstuk 100 g",
-     "title": "Jumbo Gourmet Mini Biefstuk 100 g",
-     "packAmount": 100,
+     "name": "Jumbo Kogelbiefstuk 1 Stuk ca. 135 g",
+     "title": "Jumbo Kogelbiefstuk 1 Stuk ca. 135 g",
+     "packAmount": 135,
      "packUnit": "g",
-     "price": 3.29,
-     "offer": {
-      "kind": "bundle",
-      "count": 5,
-      "price": 10,
-      "validFrom": "2026-11-25",
-      "validUntil": "2027-01-12",
-      "label": "5 voor 10,00"
-     }
+     "price": 4.99
     },
     "zalm": {
      "store": "jumbo",
@@ -453,7 +445,7 @@
      "title": "Roomboter Ongezouten 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.95
+     "price": 2.15
     },
     "ei": {
      "store": "jumbo",
@@ -525,7 +517,7 @@
      "title": "Jumbo Macaroni Vlugkokend 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 0.39
+     "price": 0.49
     },
     "lasagne": {
      "store": "jumbo",
@@ -553,11 +545,11 @@
     },
     "couscous": {
      "store": "jumbo",
-     "name": "Jumbo Couscous 400 g",
-     "title": "Jumbo Couscous 400 g",
+     "name": "Jumbo Biologisch Couscous 400 g",
+     "title": "Jumbo Biologisch Couscous 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 1.39
+     "price": 1.49
     },
     "quinoa": {
      "store": "jumbo",
@@ -666,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-17",
-      "validUntil": "2026-12-17",
+      "validFrom": "2026-12-18",
+      "validUntil": "2026-12-18",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-17",
-      "validUntil": "2026-12-17",
+      "validFrom": "2026-12-18",
+      "validUntil": "2026-12-18",
       "label": "3+1 gratis"
      }
     },
@@ -698,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-17",
-      "validUntil": "2026-12-17",
+      "validFrom": "2026-12-18",
+      "validUntil": "2026-12-18",
       "label": "3+1 gratis"
      }
     },
@@ -741,7 +733,7 @@
      "title": "Roomboter Ongezouten 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.95
+     "price": 2.15
     },
     "peper": {
      "store": "jumbo",
@@ -861,15 +853,15 @@
      "title": "Jumbo - Stokbrood Kruidenboter - 2 Stuks",
      "packAmount": 350,
      "packUnit": "g",
-     "price": 1.69
+     "price": 1.89
     },
     "pita": {
      "store": "jumbo",
-     "name": "Jumbo Pita Broodjes 4 Stuks",
-     "title": "Jumbo Pita Broodjes 4 Stuks",
-     "packAmount": 200,
+     "name": "Jumbo - Pita Broodjes - 10 Stuks",
+     "title": "Jumbo - Pita Broodjes - 10 Stuks",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 0.6
+     "price": 0.75
     },
     "doperwten": {
      "store": "jumbo",
@@ -882,7 +874,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-17T11:18:30.082Z",
+   "fetchedAt": "2026-12-18T10:51:22.730Z",
    "stale": false,
    "products": {
     "ui": {
@@ -959,11 +951,18 @@
     },
     "tomaat": {
      "store": "aldi",
-     "name": "Cherrytomaten",
-     "title": "Cherrytomaten",
-     "packAmount": 250,
+     "name": "Romatomaten",
+     "title": "Romatomaten",
+     "packAmount": 750,
      "packUnit": "g",
-     "price": 0.95
+     "price": 2.89,
+     "offer": {
+      "kind": "price",
+      "price": 1.49,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "label": "van 2,89 voor 1,49"
+     }
     },
     "cherrytomaten": {
      "store": "aldi",
@@ -971,7 +970,7 @@
      "title": "Cherrytomaten",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 0.95
+     "price": 0.99
     },
     "komkommer": {
      "store": "aldi",
@@ -1266,7 +1265,7 @@
      "title": "Feta",
      "packAmount": 200,
      "packUnit": "g",
-     "price": 1.65
+     "price": 1.59
     },
     "mozzarella": {
      "store": "aldi",
