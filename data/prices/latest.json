@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-18T10:51:22.730Z",
+ "generatedAt": "2026-12-19T10:22:52.741Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-18T10:51:22.730Z",
+   "fetchedAt": "2026-12-19T10:22:52.741Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-18T10:51:22.730Z",
+   "fetchedAt": "2026-12-19T10:22:52.741Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-18T10:51:22.730Z",
+   "fetchedAt": "2026-12-19T10:22:52.741Z",
    "stale": false,
    "products": {
     "ui": {
@@ -113,11 +113,11 @@
     },
     "champignons": {
      "store": "jumbo",
-     "name": "Jumbo Gesneden Champignons 280 g",
-     "title": "Jumbo Gesneden Champignons 280 g",
-     "packAmount": 280,
+     "name": "Jumbo Gesneden Kastanjechampignons 400 g",
+     "title": "Jumbo Gesneden Kastanjechampignons 400 g",
+     "packAmount": 400,
      "packUnit": "g",
-     "price": 1.09
+     "price": 2.69
     },
     "tomaat": {
      "store": "jumbo",
@@ -169,11 +169,11 @@
     },
     "rode-kool": {
      "store": "jumbo",
-     "name": "Jumbo Rode Kool 690 g",
-     "title": "Jumbo Rode Kool 690 g",
-     "packAmount": 690,
+     "name": "Jumbo Biologisch Gesneden Rode Kool 300 g",
+     "title": "Jumbo Biologisch Gesneden Rode Kool 300 g",
+     "packAmount": 300,
      "packUnit": "g",
-     "price": 0.99
+     "price": 2.29
     },
     "boerenkool": {
      "store": "jumbo",
@@ -309,7 +309,7 @@
      "title": "Jumbo Kipfilet 800 g",
      "packAmount": 800,
      "packUnit": "g",
-     "price": 9.19
+     "price": 9.15
     },
     "kipdij": {
      "store": "jumbo",
@@ -345,11 +345,11 @@
     },
     "rookworst": {
      "store": "jumbo",
-     "name": "Jumbo Runderrookworst 275 g",
-     "title": "Jumbo Runderrookworst 275 g",
-     "packAmount": 275,
+     "name": "Jumbo Gelderse Rookworst 375 g",
+     "title": "Jumbo Gelderse Rookworst 375 g",
+     "packAmount": 375,
      "packUnit": "g",
-     "price": 3.73
+     "price": 3.95
     },
     "biefstuk": {
      "store": "jumbo",
@@ -533,7 +533,7 @@
      "title": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 0.59
+     "price": 0.69
     },
     "risottorijst": {
      "store": "jumbo",
@@ -641,11 +641,11 @@
     },
     "mais": {
      "store": "jumbo",
-     "name": "Jumbo Maïskorrels 330 g",
-     "title": "Jumbo Maïskorrels 330 g",
-     "packAmount": 330,
+     "name": "Jumbo Popcorn Maïs 500 g",
+     "title": "Jumbo Popcorn Maïs 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 1.1
+     "price": 2.29
     },
     "kikkererwten": {
      "store": "jumbo",
@@ -658,50 +658,26 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-18",
+      "validFrom": "2026-12-19",
+      "validUntil": "2026-12-19",
       "label": "3+1 gratis"
      }
     },
     "kidneybonen": {
      "store": "jumbo",
-     "name": "Jumbo Biologische Kidneybonen 400 g",
-     "title": "Jumbo Biologische Kidneybonen 400 g",
-     "packAmount": 400,
+     "name": "Jumbo Gedroogde Rode Kidneybonen 500 g",
+     "title": "Jumbo Gedroogde Rode Kidneybonen 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 1.15,
-     "offer": {
-      "kind": "multi",
-      "buy": 4,
-      "pay": 3,
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-18",
-      "label": "3+1 gratis"
-     }
-    },
-    "zwarte-bonen": {
-     "store": "jumbo",
-     "name": "Jumbo Biologische Zwarte Bonen 405 g",
-     "title": "Jumbo Biologische Zwarte Bonen 405 g",
-     "packAmount": 405,
-     "packUnit": "g",
-     "price": 1.29,
-     "offer": {
-      "kind": "multi",
-      "buy": 4,
-      "pay": 3,
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-18",
-      "label": "3+1 gratis"
-     }
+     "price": 2.49
     },
     "tonijn": {
      "store": "jumbo",
-     "name": "Tonijnstukken in water 3x160g",
-     "title": "Tonijnstukken in water 3x160g",
-     "packAmount": 480,
+     "name": "Jumbo Tonijn Steaks 2 Stuks",
+     "title": "Jumbo Tonijn Steaks 2 Stuks",
+     "packAmount": 250,
      "packUnit": "g",
-     "price": 6.27
+     "price": 6.59
     },
     "pesto": {
      "store": "jumbo",
@@ -769,11 +745,11 @@
     },
     "kerrie": {
      "store": "jumbo",
-     "name": "Jumbo's Kerrie Mayonaise 250 ml",
-     "title": "Jumbo's Kerrie Mayonaise 250 ml",
-     "packAmount": 250,
-     "packUnit": "ml",
-     "price": 1.99
+     "name": "Verstegen Kerrie 40 g",
+     "title": "Verstegen Kerrie 40 g",
+     "packAmount": 40,
+     "packUnit": "g",
+     "price": 3.05
     },
     "italiaanse-kruiden": {
      "store": "jumbo",
@@ -841,11 +817,11 @@
     },
     "bouillon": {
      "store": "jumbo",
-     "name": "Jumbo Runderbouillon 340ML",
-     "title": "Jumbo Runderbouillon 340ML",
-     "packAmount": 340,
-     "packUnit": "ml",
-     "price": 1.79
+     "name": "MAGGI Bouillon Kip 123 g",
+     "title": "MAGGI Bouillon Kip 123 g",
+     "packAmount": 123,
+     "packUnit": "g",
+     "price": 1.69
     },
     "stokbrood": {
      "store": "jumbo",
@@ -874,7 +850,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-18T10:51:22.730Z",
+   "fetchedAt": "2026-12-19T10:22:52.741Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1585,7 +1561,7 @@
      "title": "Doperwten",
      "packAmount": 370,
      "packUnit": "ml",
-     "price": 0.37
+     "price": 0.45
     }
    }
   }
