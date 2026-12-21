@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-20T10:28:35.381Z",
+ "generatedAt": "2026-12-21T12:24:56.911Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-20T10:28:35.381Z",
+   "fetchedAt": "2026-12-21T12:24:56.911Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-20T10:28:35.381Z",
+   "fetchedAt": "2026-12-21T12:24:56.911Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-20T10:28:35.381Z",
+   "fetchedAt": "2026-12-21T12:24:56.911Z",
    "stale": false,
    "products": {
     "ui": {
@@ -225,11 +225,11 @@
     },
     "citroen": {
      "store": "jumbo",
-     "name": "Jumbo Citroenen 500 g",
-     "title": "Jumbo Citroenen 500 g",
-     "packAmount": 500,
+     "name": "Jumbo Citroengras 100 g",
+     "title": "Jumbo Citroengras 100 g",
+     "packAmount": 100,
      "packUnit": "g",
-     "price": 1.65
+     "price": 3.55
     },
     "limoen": {
      "store": "jumbo",
@@ -589,15 +589,7 @@
      "title": "Jumbo's Verse Gnocchi 400 g",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.99,
-     "offer": {
-      "kind": "multi",
-      "buy": 2,
-      "pay": 1,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "label": "1+1 gratis"
-     }
+     "price": 2.99
     },
     "taco-kruiden": {
      "store": "jumbo",
@@ -658,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-20",
-      "validUntil": "2026-12-20",
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-21",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-20",
-      "validUntil": "2026-12-20",
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-21",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-20",
-      "validUntil": "2026-12-20",
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-21",
       "label": "3+1 gratis"
      }
     },
@@ -874,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-20T10:28:35.381Z",
+   "fetchedAt": "2026-12-21T12:24:56.911Z",
    "stale": false,
    "products": {
     "ui": {
@@ -915,7 +907,7 @@
      "title": "Broccoli",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.19
+     "price": 0.99
     },
     "bloemkool": {
      "store": "aldi",
@@ -955,14 +947,7 @@
      "title": "Romatomaten",
      "packAmount": 750,
      "packUnit": "g",
-     "price": 2.89,
-     "offer": {
-      "kind": "price",
-      "price": 1.49,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "label": "van 2,89 voor 1,49"
-     }
+     "price": 2.89
     },
     "cherrytomaten": {
      "store": "aldi",
@@ -1042,7 +1027,14 @@
      "title": "Krielaardappelen",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 2.19
+     "price": 2.19,
+     "offer": {
+      "kind": "price",
+      "price": 1.49,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "label": "van 2,19 voor 1,49"
+     }
     },
     "krieltjes": {
      "store": "aldi",
@@ -1050,7 +1042,14 @@
      "title": "Mini krieltjes",
      "packAmount": 700,
      "packUnit": "g",
-     "price": 1.29
+     "price": 1.29,
+     "offer": {
+      "kind": "price",
+      "price": 0.99,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "label": "van 1,29 voor 0,99"
+     }
     },
     "avocado": {
      "store": "aldi",
@@ -1106,14 +1105,7 @@
      "title": "Appels",
      "packAmount": 6,
      "packUnit": "stuk",
-     "price": 2.99,
-     "offer": {
-      "kind": "price",
-      "price": 2.49,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "label": "van 2,99 voor 2,49"
-     }
+     "price": 2.99
     },
     "tauge": {
      "store": "aldi",
@@ -1281,7 +1273,14 @@
      "title": "Geraspte kaas",
      "packAmount": 150,
      "packUnit": "g",
-     "price": 1.73
+     "price": 1.73,
+     "offer": {
+      "kind": "price",
+      "price": 1.49,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "label": "van 1,73 voor 1,49"
+     }
     },
     "parmezaan": {
      "store": "aldi",
