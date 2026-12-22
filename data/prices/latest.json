@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-21T12:24:56.911Z",
+ "generatedAt": "2026-12-22T12:12:33.561Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-21T12:24:56.911Z",
+   "fetchedAt": "2026-12-22T12:12:33.561Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-21T12:24:56.911Z",
+   "fetchedAt": "2026-12-22T12:12:33.561Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-21T12:24:56.911Z",
+   "fetchedAt": "2026-12-22T12:12:33.561Z",
    "stale": false,
    "products": {
     "ui": {
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-21",
+      "validFrom": "2026-12-22",
+      "validUntil": "2026-12-22",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-21",
+      "validFrom": "2026-12-22",
+      "validUntil": "2026-12-22",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-21",
+      "validFrom": "2026-12-22",
+      "validUntil": "2026-12-22",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-21T12:24:56.911Z",
+   "fetchedAt": "2026-12-22T12:12:33.561Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1023,18 +1023,11 @@
     },
     "aardappelen": {
      "store": "aldi",
-     "name": "Krielaardappelen",
-     "title": "Krielaardappelen",
-     "packAmount": 1000,
+     "name": "Extra grote aardappelen",
+     "title": "Extra grote aardappelen",
+     "packAmount": 3000,
      "packUnit": "g",
-     "price": 2.19,
-     "offer": {
-      "kind": "price",
-      "price": 1.49,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "label": "van 2,19 voor 1,49"
-     }
+     "price": 3.69
     },
     "krieltjes": {
      "store": "aldi",
