@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-22T12:12:33.561Z",
+ "generatedAt": "2026-12-23T11:53:35.618Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-22T12:12:33.561Z",
+   "fetchedAt": "2026-12-23T11:53:35.618Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-22T12:12:33.561Z",
+   "fetchedAt": "2026-12-23T11:53:35.618Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-22T12:12:33.561Z",
+   "fetchedAt": "2026-12-23T11:53:35.618Z",
    "stale": false,
    "products": {
     "ui": {
@@ -541,7 +541,7 @@
      "title": "Jumbo Risotto rijst Arborio 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.95
+     "price": 1.89
     },
     "couscous": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-22",
+      "validFrom": "2026-12-23",
+      "validUntil": "2026-12-23",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-22",
+      "validFrom": "2026-12-23",
+      "validUntil": "2026-12-23",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-22",
+      "validFrom": "2026-12-23",
+      "validUntil": "2026-12-23",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-22T12:12:33.561Z",
+   "fetchedAt": "2026-12-23T11:53:35.618Z",
    "stale": false,
    "products": {
     "ui": {
@@ -995,7 +995,7 @@
      "title": "Rode kool met appel",
      "packAmount": 720,
      "packUnit": "g",
-     "price": 0.39
+     "price": 0.59
     },
     "boerenkool": {
      "store": "aldi",
@@ -1234,7 +1234,7 @@
      "title": "Roomboter",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 0.99
+     "price": 1.09
     },
     "ei": {
      "store": "aldi",
