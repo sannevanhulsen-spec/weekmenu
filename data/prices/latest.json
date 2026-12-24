@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-23T11:53:35.618Z",
+ "generatedAt": "2026-12-24T11:59:18.326Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-23T11:53:35.618Z",
+   "fetchedAt": "2026-12-24T11:59:18.326Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-23T11:53:35.618Z",
+   "fetchedAt": "2026-12-24T11:59:18.326Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
    "fetchedAt": "2026-12-23T11:53:35.618Z",
-   "stale": false,
+   "stale": true,
    "products": {
     "ui": {
      "store": "jumbo",
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-23T11:53:35.618Z",
+   "fetchedAt": "2026-12-24T11:59:18.326Z",
    "stale": false,
    "products": {
     "ui": {
@@ -915,7 +915,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.49
+     "price": 2.39
     },
     "spinazie": {
      "store": "aldi",
@@ -923,7 +923,7 @@
      "title": "Spinazie",
      "packAmount": 800,
      "packUnit": "g",
-     "price": 1.19
+     "price": 1.09
     },
     "sperziebonen": {
      "store": "aldi",
@@ -1027,7 +1027,7 @@
      "title": "Extra grote aardappelen",
      "packAmount": 3000,
      "packUnit": "g",
-     "price": 3.69
+     "price": 3.49
     },
     "krieltjes": {
      "store": "aldi",
@@ -1072,9 +1072,9 @@
      "store": "aldi",
      "name": "Gember",
      "title": "Gember",
-     "packAmount": 100,
+     "packAmount": 1000,
      "packUnit": "g",
-     "price": 5.99
+     "price": 5.98
     },
     "lente-ui": {
      "store": "aldi",
@@ -1130,7 +1130,7 @@
      "title": "Rundergehakt",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 10.45
+     "price": 10.35
     },
     "varkenshaas": {
      "store": "aldi",
@@ -1194,7 +1194,7 @@
      "title": "Biologische tofu",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.86
+     "price": 1.81
     },
     "vega-gehakt": {
      "store": "aldi",
@@ -1289,7 +1289,7 @@
      "title": "Geitenkaasschijfjes",
      "packAmount": 200,
      "packUnit": "g",
-     "price": 2.09
+     "price": 2.05
     },
     "spaghetti": {
      "store": "aldi",
@@ -1313,7 +1313,7 @@
      "title": "Macaroni",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 0.65
+     "price": 0.63
     },
     "lasagne": {
      "store": "aldi",
@@ -1321,7 +1321,14 @@
      "title": "Lasagnebladen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.65
+     "price": 1.59,
+     "offer": {
+      "kind": "price",
+      "price": 1.39,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "label": "van 1,59 voor 1,39"
+     }
     },
     "rijst": {
      "store": "aldi",
@@ -1329,7 +1336,7 @@
      "title": "Zilvervliesrijst",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 0.94
+     "price": 0.95
     },
     "risottorijst": {
      "store": "aldi",
@@ -1337,7 +1344,7 @@
      "title": "Risotto",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.94
+     "price": 1.86
     },
     "couscous": {
      "store": "aldi",
@@ -1353,7 +1360,7 @@
      "title": "Mie nestjes",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.18
+     "price": 1.17
     },
     "wraps": {
      "store": "aldi",
@@ -1473,7 +1480,7 @@
      "title": "Onthardingszout",
      "packAmount": 2000,
      "packUnit": "g",
-     "price": 1.08
+     "price": 1.07
     },
     "peper": {
      "store": "aldi",
@@ -1489,7 +1496,7 @@
      "title": "Paprikapoeder",
      "packAmount": 50,
      "packUnit": "g",
-     "price": 0.79
+     "price": 0.76
     },
     "kerrie": {
      "store": "aldi",
@@ -1513,7 +1520,7 @@
      "title": "Bloemkoolroosjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 2.49
+     "price": 2.39
     },
     "honing": {
      "store": "aldi",
@@ -1521,7 +1528,7 @@
      "title": "Honinghoepels",
      "packAmount": 375,
      "packUnit": "g",
-     "price": 1.19
+     "price": 1.29
     },
     "azijn": {
      "store": "aldi",
@@ -1529,7 +1536,7 @@
      "title": "Schoonmaakazijn",
      "packAmount": 1000,
      "packUnit": "ml",
-     "price": 0.49
+     "price": 0.48
     },
     "sojasaus": {
      "store": "aldi",
