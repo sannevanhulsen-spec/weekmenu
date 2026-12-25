@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-24T11:59:18.326Z",
+ "generatedAt": "2026-12-25T11:50:59.259Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-24T11:59:18.326Z",
+   "fetchedAt": "2026-12-25T11:50:59.259Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-24T11:59:18.326Z",
+   "fetchedAt": "2026-12-25T11:50:59.259Z",
    "stale": false,
    "products": {}
   },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-24T11:59:18.326Z",
+   "fetchedAt": "2026-12-25T11:50:59.259Z",
    "stale": false,
    "products": {
     "ui": {
