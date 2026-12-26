@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-25T11:50:59.259Z",
+ "generatedAt": "2026-12-26T11:19:58.128Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-25T11:50:59.259Z",
+   "fetchedAt": "2026-12-26T11:19:58.128Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-25T11:50:59.259Z",
+   "fetchedAt": "2026-12-26T11:19:58.128Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-23T11:53:35.618Z",
-   "stale": true,
+   "fetchedAt": "2026-12-26T11:19:58.128Z",
+   "stale": false,
    "products": {
     "ui": {
      "store": "jumbo",
@@ -209,11 +209,11 @@
     },
     "krieltjes": {
      "store": "jumbo",
-     "name": "Jumbo Minikrieltjes 450 g",
-     "title": "Jumbo Minikrieltjes 450 g",
-     "packAmount": 450,
+     "name": "Jumbo Minikrieltjes 600 g",
+     "title": "Jumbo Minikrieltjes 600 g",
+     "packAmount": 600,
      "packUnit": "g",
-     "price": 0.99
+     "price": 1.25
     },
     "avocado": {
      "store": "jumbo",
@@ -413,7 +413,7 @@
      "title": "Halfvolle Melk 2 L",
      "packAmount": 2000,
      "packUnit": "ml",
-     "price": 1.45
+     "price": 1.57
     },
     "kookroom": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-23",
+      "validFrom": "2026-12-26",
+      "validUntil": "2026-12-26",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-23",
+      "validFrom": "2026-12-26",
+      "validUntil": "2026-12-26",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-23",
+      "validFrom": "2026-12-26",
+      "validUntil": "2026-12-26",
       "label": "3+1 gratis"
      }
     },
@@ -845,7 +845,7 @@
      "title": "Jumbo - Stokbrood Kruidenboter - 2 Stuks",
      "packAmount": 350,
      "packUnit": "g",
-     "price": 1.89
+     "price": 1.79
     },
     "pita": {
      "store": "jumbo",
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-25T11:50:59.259Z",
+   "fetchedAt": "2026-12-26T11:19:58.128Z",
    "stale": false,
    "products": {
     "ui": {
