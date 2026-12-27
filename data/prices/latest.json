@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-26T11:19:58.128Z",
+ "generatedAt": "2026-12-27T11:29:05.500Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-26T11:19:58.128Z",
+   "fetchedAt": "2026-12-27T11:29:05.500Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-26T11:19:58.128Z",
+   "fetchedAt": "2026-12-27T11:29:05.500Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-26T11:19:58.128Z",
+   "fetchedAt": "2026-12-27T11:29:05.500Z",
    "stale": false,
    "products": {
     "ui": {
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-26",
-      "validUntil": "2026-12-26",
+      "validFrom": "2026-12-27",
+      "validUntil": "2026-12-27",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-26",
-      "validUntil": "2026-12-26",
+      "validFrom": "2026-12-27",
+      "validUntil": "2026-12-27",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-26",
-      "validUntil": "2026-12-26",
+      "validFrom": "2026-12-27",
+      "validUntil": "2026-12-27",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-26T11:19:58.128Z",
+   "fetchedAt": "2026-12-27T11:29:05.500Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1144,9 +1144,9 @@
      "store": "aldi",
      "name": "Spekreepjes",
      "title": "Spekreepjes",
-     "packAmount": 380,
+     "packAmount": 300,
      "packUnit": "g",
-     "price": 2.99
+     "price": 3.39
     },
     "rookworst": {
      "store": "aldi",
