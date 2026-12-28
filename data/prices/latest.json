@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-27T11:29:05.500Z",
+ "generatedAt": "2026-12-28T13:45:12.959Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-27T11:29:05.500Z",
+   "fetchedAt": "2026-12-28T13:45:12.959Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-27T11:29:05.500Z",
+   "fetchedAt": "2026-12-28T13:45:12.959Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-27T11:29:05.500Z",
+   "fetchedAt": "2026-12-28T13:45:12.959Z",
    "stale": false,
    "products": {
     "ui": {
@@ -89,11 +89,11 @@
     },
     "bloemkool": {
      "store": "jumbo",
-     "name": "Jumbo Roosjesbloemkool 400 g",
-     "title": "Jumbo Roosjesbloemkool 400 g",
-     "packAmount": 400,
+     "name": "Jumbo Bloemkool Roosjes Voordeelverpakking 750 g",
+     "title": "Jumbo Bloemkool Roosjes Voordeelverpakking 750 g",
+     "packAmount": 750,
      "packUnit": "g",
-     "price": 2.69
+     "price": 1.72
     },
     "spinazie": {
      "store": "jumbo",
@@ -105,11 +105,11 @@
     },
     "sperziebonen": {
      "store": "jumbo",
-     "name": "Jumbo Sperziebonen 500 g",
-     "title": "Jumbo Sperziebonen 500 g",
-     "packAmount": 500,
+     "name": "Jumbo Sperziebonen Biologisch 400 g",
+     "title": "Jumbo Sperziebonen Biologisch 400 g",
+     "packAmount": 400,
      "packUnit": "g",
-     "price": 2.29
+     "price": 2.79
     },
     "champignons": {
      "store": "jumbo",
@@ -201,11 +201,19 @@
     },
     "aardappelen": {
      "store": "jumbo",
-     "name": "Jumbo Aardappelen Vastkokend 3 kg",
-     "title": "Jumbo Aardappelen Vastkokend 3 kg",
-     "packAmount": 3000,
+     "name": "Jumbo Aardappelen Vastkokend 1 kg",
+     "title": "Jumbo Aardappelen Vastkokend 1 kg",
+     "packAmount": 1000,
      "packUnit": "g",
-     "price": 3.99
+     "price": 1.19,
+     "offer": {
+      "kind": "bundle",
+      "count": 2,
+      "price": 1.99,
+      "validFrom": "2026-12-28",
+      "validUntil": "2027-01-03",
+      "label": "2 voor 1,99"
+     }
     },
     "krieltjes": {
      "store": "jumbo",
@@ -225,11 +233,11 @@
     },
     "citroen": {
      "store": "jumbo",
-     "name": "Jumbo Citroengras 100 g",
-     "title": "Jumbo Citroengras 100 g",
-     "packAmount": 100,
+     "name": "Jumbo Citroenen 500 g",
+     "title": "Jumbo Citroenen 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 3.55
+     "price": 1.65
     },
     "limoen": {
      "store": "jumbo",
@@ -421,7 +429,7 @@
      "title": "Jumbo Kookroom 20% Vet 250 ml",
      "packAmount": 250,
      "packUnit": "ml",
-     "price": 0.99
+     "price": 1.09
     },
     "creme-fraiche": {
      "store": "jumbo",
@@ -437,15 +445,15 @@
      "title": "Jumbo Griekse Yoghurt Biologisch 10% Vet 1 kg",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 2.99
+     "price": 3.15
     },
     "boter": {
      "store": "jumbo",
-     "name": "Roomboter Ongezouten 500 g",
-     "title": "Roomboter Ongezouten 500 g",
-     "packAmount": 500,
+     "name": "Roomboter Ongezouten 250 g",
+     "title": "Roomboter Ongezouten 250 g",
+     "packAmount": 250,
      "packUnit": "g",
-     "price": 2.15
+     "price": 1.09
     },
     "ei": {
      "store": "jumbo",
@@ -577,8 +585,8 @@
     },
     "wraps": {
      "store": "jumbo",
-     "name": "Knorr Wraps Tomaten 6 stuks",
-     "title": "Knorr Wraps Tomaten 6 stuks",
+     "name": "Knorr Wraps Wortel 6 stuks",
+     "title": "Knorr Wraps Wortel 6 stuks",
      "packAmount": 240,
      "packUnit": "g",
      "price": 2.89
@@ -650,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-27",
-      "validUntil": "2026-12-27",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-28",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-27",
-      "validUntil": "2026-12-27",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-28",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-27",
-      "validUntil": "2026-12-27",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-28",
       "label": "3+1 gratis"
      }
     },
@@ -721,11 +729,11 @@
     },
     "zout": {
      "store": "jumbo",
-     "name": "Roomboter Ongezouten 500 g",
-     "title": "Roomboter Ongezouten 500 g",
-     "packAmount": 500,
+     "name": "Roomboter Ongezouten 250 g",
+     "title": "Roomboter Ongezouten 250 g",
+     "packAmount": 250,
      "packUnit": "g",
-     "price": 2.15
+     "price": 1.09
     },
     "peper": {
      "store": "jumbo",
@@ -777,11 +785,11 @@
     },
     "bloem": {
      "store": "jumbo",
-     "name": "Jumbo Roosjesbloemkool 400 g",
-     "title": "Jumbo Roosjesbloemkool 400 g",
-     "packAmount": 400,
+     "name": "Jumbo Bloemkool Roosjes Voordeelverpakking 750 g",
+     "title": "Jumbo Bloemkool Roosjes Voordeelverpakking 750 g",
+     "packAmount": 750,
      "packUnit": "g",
-     "price": 2.69
+     "price": 1.72
     },
     "honing": {
      "store": "jumbo",
@@ -866,7 +874,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-27T11:29:05.500Z",
+   "fetchedAt": "2026-12-28T13:45:12.959Z",
    "stale": false,
    "products": {
     "ui": {
@@ -907,7 +915,7 @@
      "title": "Broccoli",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 0.99
+     "price": 1.19
     },
     "bloemkool": {
      "store": "aldi",
@@ -1027,7 +1035,14 @@
      "title": "Extra grote aardappelen",
      "packAmount": 3000,
      "packUnit": "g",
-     "price": 3.49
+     "price": 3.49,
+     "offer": {
+      "kind": "price",
+      "price": 2.49,
+      "validFrom": "2026-12-28",
+      "validUntil": "2027-01-03",
+      "label": "van 3,49 voor 2,49"
+     }
     },
     "krieltjes": {
      "store": "aldi",
@@ -1035,14 +1050,7 @@
      "title": "Mini krieltjes",
      "packAmount": 700,
      "packUnit": "g",
-     "price": 1.29,
-     "offer": {
-      "kind": "price",
-      "price": 0.99,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "label": "van 1,29 voor 0,99"
-     }
+     "price": 1.29
     },
     "avocado": {
      "store": "aldi",
@@ -1058,7 +1066,14 @@
      "title": "Citroenen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.49
+     "price": 1.49,
+     "offer": {
+      "kind": "price",
+      "price": 0.99,
+      "validFrom": "2026-12-28",
+      "validUntil": "2027-01-03",
+      "label": "van 1,49 voor 0,99"
+     }
     },
     "limoen": {
      "store": "aldi",
@@ -1260,21 +1275,6 @@
      "packUnit": "g",
      "price": 0.89
     },
-    "geraspte-kaas": {
-     "store": "aldi",
-     "name": "Geraspte kaas",
-     "title": "Geraspte kaas",
-     "packAmount": 150,
-     "packUnit": "g",
-     "price": 1.73,
-     "offer": {
-      "kind": "price",
-      "price": 1.49,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "label": "van 1,73 voor 1,49"
-     }
-    },
     "parmezaan": {
      "store": "aldi",
      "name": "Parmigiano Reggiano",
@@ -1321,14 +1321,7 @@
      "title": "Lasagnebladen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.59,
-     "offer": {
-      "kind": "price",
-      "price": 1.39,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "label": "van 1,59 voor 1,39"
-     }
+     "price": 1.59
     },
     "rijst": {
      "store": "aldi",
