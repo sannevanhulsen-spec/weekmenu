@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-28T13:45:12.959Z",
+ "generatedAt": "2026-12-29T13:10:41.074Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-28T13:45:12.959Z",
+   "fetchedAt": "2026-12-29T13:10:41.074Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-28T13:45:12.959Z",
+   "fetchedAt": "2026-12-29T13:10:41.074Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-28T13:45:12.959Z",
+   "fetchedAt": "2026-12-29T13:10:41.074Z",
    "stale": false,
    "products": {
     "ui": {
@@ -237,7 +237,7 @@
      "title": "Jumbo Citroenen 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.65
+     "price": 1.59
     },
     "limoen": {
      "store": "jumbo",
@@ -437,7 +437,7 @@
      "title": "Crème Fraîche 200 g",
      "packAmount": 200,
      "packUnit": "g",
-     "price": 0.95
+     "price": 1.09
     },
     "yoghurt": {
      "store": "jumbo",
@@ -449,11 +449,11 @@
     },
     "boter": {
      "store": "jumbo",
-     "name": "Roomboter Ongezouten 250 g",
-     "title": "Roomboter Ongezouten 250 g",
-     "packAmount": 250,
+     "name": "Roomboter Ongezouten 500 g",
+     "title": "Roomboter Ongezouten 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 1.09
+     "price": 2.49
     },
     "ei": {
      "store": "jumbo",
@@ -585,8 +585,8 @@
     },
     "wraps": {
      "store": "jumbo",
-     "name": "Knorr Wraps Wortel 6 stuks",
-     "title": "Knorr Wraps Wortel 6 stuks",
+     "name": "Knorr Wraps Tomaten 6 stuks",
+     "title": "Knorr Wraps Tomaten 6 stuks",
      "packAmount": 240,
      "packUnit": "g",
      "price": 2.89
@@ -658,8 +658,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-28",
-      "validUntil": "2026-12-28",
+      "validFrom": "2026-12-29",
+      "validUntil": "2026-12-29",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +674,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-28",
-      "validUntil": "2026-12-28",
+      "validFrom": "2026-12-29",
+      "validUntil": "2026-12-29",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +690,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-28",
-      "validUntil": "2026-12-28",
+      "validFrom": "2026-12-29",
+      "validUntil": "2026-12-29",
       "label": "3+1 gratis"
      }
     },
@@ -729,11 +729,11 @@
     },
     "zout": {
      "store": "jumbo",
-     "name": "Roomboter Ongezouten 250 g",
-     "title": "Roomboter Ongezouten 250 g",
-     "packAmount": 250,
+     "name": "Roomboter Ongezouten 500 g",
+     "title": "Roomboter Ongezouten 500 g",
+     "packAmount": 500,
      "packUnit": "g",
-     "price": 1.09
+     "price": 2.49
     },
     "peper": {
      "store": "jumbo",
@@ -874,7 +874,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-28T13:45:12.959Z",
+   "fetchedAt": "2026-12-29T13:10:41.074Z",
    "stale": false,
    "products": {
     "ui": {
@@ -915,7 +915,7 @@
      "title": "Broccoli",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.19
+     "price": 1.29
     },
     "bloemkool": {
      "store": "aldi",
@@ -939,7 +939,7 @@
      "title": "Sperziebonen",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.99
+     "price": 2.19
     },
     "champignons": {
      "store": "aldi",
@@ -951,11 +951,11 @@
     },
     "tomaat": {
      "store": "aldi",
-     "name": "Romatomaten",
-     "title": "Romatomaten",
-     "packAmount": 750,
+     "name": "Cherrytomaten",
+     "title": "Cherrytomaten",
+     "packAmount": 250,
      "packUnit": "g",
-     "price": 2.89
+     "price": 0.99
     },
     "cherrytomaten": {
      "store": "aldi",
@@ -1091,14 +1091,6 @@
      "packUnit": "g",
      "price": 5.98
     },
-    "lente-ui": {
-     "store": "aldi",
-     "name": "Bosui",
-     "title": "Bosui",
-     "packAmount": 120,
-     "packUnit": "g",
-     "price": 0.89
-    },
     "koriander": {
      "store": "aldi",
      "name": "Koriander",
@@ -1149,11 +1141,11 @@
     },
     "varkenshaas": {
      "store": "aldi",
-     "name": "Varkenshaas",
-     "title": "Varkenshaas",
-     "packAmount": 650,
+     "name": "Mini-varkenshaas",
+     "title": "Mini-varkenshaas",
+     "packAmount": 150,
      "packUnit": "g",
-     "price": 5.79
+     "price": 1.14
     },
     "spekreepjes": {
      "store": "aldi",
@@ -1185,7 +1177,7 @@
      "title": "Zalmfilets",
      "packAmount": 250,
      "packUnit": "g",
-     "price": 4.59
+     "price": 4.75
     },
     "kabeljauw": {
      "store": "aldi",
