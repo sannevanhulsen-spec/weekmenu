@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-29T13:10:41.074Z",
+ "generatedAt": "2026-12-30T12:22:12.104Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-29T13:10:41.074Z",
+   "fetchedAt": "2026-12-30T12:22:12.104Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-29T13:10:41.074Z",
+   "fetchedAt": "2026-12-30T12:22:12.104Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-29T13:10:41.074Z",
+   "fetchedAt": "2026-12-30T12:22:12.104Z",
    "stale": false,
    "products": {
     "ui": {
@@ -201,19 +201,11 @@
     },
     "aardappelen": {
      "store": "jumbo",
-     "name": "Jumbo Aardappelen Vastkokend 1 kg",
-     "title": "Jumbo Aardappelen Vastkokend 1 kg",
-     "packAmount": 1000,
+     "name": "Jumbo Aardappelen Vastkokend 3 kg",
+     "title": "Jumbo Aardappelen Vastkokend 3 kg",
+     "packAmount": 3000,
      "packUnit": "g",
-     "price": 1.19,
-     "offer": {
-      "kind": "bundle",
-      "count": 2,
-      "price": 1.99,
-      "validFrom": "2026-12-28",
-      "validUntil": "2027-01-03",
-      "label": "2 voor 1,99"
-     }
+     "price": 3.99
     },
     "krieltjes": {
      "store": "jumbo",
@@ -237,7 +229,7 @@
      "title": "Jumbo Citroenen 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 1.59
+     "price": 1.65
     },
     "limoen": {
      "store": "jumbo",
@@ -658,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-29",
-      "validUntil": "2026-12-29",
+      "validFrom": "2026-12-30",
+      "validUntil": "2026-12-30",
       "label": "3+1 gratis"
      }
     },
@@ -674,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-29",
-      "validUntil": "2026-12-29",
+      "validFrom": "2026-12-30",
+      "validUntil": "2026-12-30",
       "label": "3+1 gratis"
      }
     },
@@ -690,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-29",
-      "validUntil": "2026-12-29",
+      "validFrom": "2026-12-30",
+      "validUntil": "2026-12-30",
       "label": "3+1 gratis"
      }
     },
@@ -874,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-29T13:10:41.074Z",
+   "fetchedAt": "2026-12-30T12:22:12.104Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1257,7 +1249,7 @@
      "title": "Feta",
      "packAmount": 200,
      "packUnit": "g",
-     "price": 1.59
+     "price": 1.79
     },
     "mozzarella": {
      "store": "aldi",
@@ -1377,7 +1369,7 @@
      "title": "Tomatenblokjes",
      "packAmount": 400,
      "packUnit": "g",
-     "price": 0.39
+     "price": 0.44
     },
     "passata": {
      "store": "aldi",
