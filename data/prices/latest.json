@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-30T12:22:12.104Z",
+ "generatedAt": "2026-12-31T12:45:57.263Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-30T12:22:12.104Z",
+   "fetchedAt": "2026-12-31T12:45:57.263Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-30T12:22:12.104Z",
+   "fetchedAt": "2026-12-31T12:45:57.263Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-30T12:22:12.104Z",
+   "fetchedAt": "2026-12-31T12:45:57.263Z",
    "stale": false,
    "products": {
     "ui": {
@@ -349,7 +349,7 @@
      "title": "Jumbo Runderrookworst 275 g",
      "packAmount": 275,
      "packUnit": "g",
-     "price": 3.73
+     "price": 2.99
     },
     "biefstuk": {
      "store": "jumbo",
@@ -413,7 +413,7 @@
      "title": "Halfvolle Melk 2 L",
      "packAmount": 2000,
      "packUnit": "ml",
-     "price": 1.57
+     "price": 1.69
     },
     "kookroom": {
      "store": "jumbo",
@@ -533,7 +533,7 @@
      "title": "Jumbo Witte Snelkookrijst Voordeelverpakking 1 kg",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 0.69
+     "price": 0.79
     },
     "risottorijst": {
      "store": "jumbo",
@@ -625,11 +625,11 @@
     },
     "kokosmelk": {
      "store": "jumbo",
-     "name": "Jumbo Biologisch Light Kokosmelk 400ML",
-     "title": "Jumbo Biologisch Light Kokosmelk 400ML",
+     "name": "Jumbo Kokosmelk 21% Vet 400 ml",
+     "title": "Jumbo Kokosmelk 21% Vet 400 ml",
      "packAmount": 400,
      "packUnit": "ml",
-     "price": 2.35
+     "price": 2.29
     },
     "mais": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-30",
-      "validUntil": "2026-12-30",
+      "validFrom": "2026-12-31",
+      "validUntil": "2026-12-31",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-30",
-      "validUntil": "2026-12-30",
+      "validFrom": "2026-12-31",
+      "validUntil": "2026-12-31",
       "label": "3+1 gratis"
      }
     },
@@ -682,18 +682,18 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-30",
-      "validUntil": "2026-12-30",
+      "validFrom": "2026-12-31",
+      "validUntil": "2026-12-31",
       "label": "3+1 gratis"
      }
     },
     "tonijn": {
      "store": "jumbo",
-     "name": "Jumbo Tonijnstukken in Water 160 g",
-     "title": "Jumbo Tonijnstukken in Water 160 g",
-     "packAmount": 160,
+     "name": "Tonijnstukken in water 3x160g",
+     "title": "Tonijnstukken in water 3x160g",
+     "packAmount": 480,
      "packUnit": "g",
-     "price": 2.09
+     "price": 6.27
     },
     "pesto": {
      "store": "jumbo",
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-30T12:22:12.104Z",
+   "fetchedAt": "2026-12-31T12:45:57.263Z",
    "stale": false,
    "products": {
     "ui": {
@@ -1081,7 +1081,7 @@
      "title": "Gember",
      "packAmount": 1000,
      "packUnit": "g",
-     "price": 5.98
+     "price": 0.6
     },
     "koriander": {
      "store": "aldi",
@@ -1209,7 +1209,7 @@
      "title": "Verse halfvolle melk",
      "packAmount": 2000,
      "packUnit": "ml",
-     "price": 1.69
+     "price": 1.77
     },
     "kookroom": {
      "store": "aldi",
