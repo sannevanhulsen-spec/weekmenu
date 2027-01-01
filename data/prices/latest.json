@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-31T12:45:57.263Z",
+ "generatedAt": "2027-01-01T13:16:23.981Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2026-12-31T12:45:57.263Z",
+   "fetchedAt": "2027-01-01T13:16:23.981Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2026-12-31T12:45:57.263Z",
+   "fetchedAt": "2027-01-01T13:16:23.981Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2026-12-31T12:45:57.263Z",
+   "fetchedAt": "2027-01-01T13:16:23.981Z",
    "stale": false,
    "products": {
     "ui": {
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-31",
-      "validUntil": "2026-12-31",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-01-01",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-31",
-      "validUntil": "2026-12-31",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-01-01",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2026-12-31",
-      "validUntil": "2026-12-31",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-01-01",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2026-12-31T12:45:57.263Z",
+   "fetchedAt": "2027-01-01T13:16:23.981Z",
    "stale": false,
    "products": {
     "ui": {
