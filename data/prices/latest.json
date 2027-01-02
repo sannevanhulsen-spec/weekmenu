@@ -1,18 +1,18 @@
 {
- "generatedAt": "2027-01-01T13:16:23.981Z",
+ "generatedAt": "2027-01-02T11:49:17.741Z",
  "stores": {
   "ah": {
-   "fetchedAt": "2027-01-01T13:16:23.981Z",
+   "fetchedAt": "2027-01-02T11:49:17.741Z",
    "stale": false,
    "products": {}
   },
   "lidl": {
-   "fetchedAt": "2027-01-01T13:16:23.981Z",
+   "fetchedAt": "2027-01-02T11:49:17.741Z",
    "stale": false,
    "products": {}
   },
   "jumbo": {
-   "fetchedAt": "2027-01-01T13:16:23.981Z",
+   "fetchedAt": "2027-01-02T11:49:17.741Z",
    "stale": false,
    "products": {
     "ui": {
@@ -221,7 +221,7 @@
      "title": "Jumbo Biologische Avocado 650 g",
      "packAmount": 650,
      "packUnit": "g",
-     "price": 3.19
+     "price": 2.99
     },
     "citroen": {
      "store": "jumbo",
@@ -477,7 +477,7 @@
      "title": "Jumbo Geraspte Kaas Belegen 48+ Voordeelverpakking 500 g",
      "packAmount": 500,
      "packUnit": "g",
-     "price": 7.99
+     "price": 8.29
     },
     "parmezaan": {
      "store": "jumbo",
@@ -650,8 +650,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2027-01-01",
-      "validUntil": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validUntil": "2027-01-02",
       "label": "3+1 gratis"
      }
     },
@@ -666,8 +666,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2027-01-01",
-      "validUntil": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validUntil": "2027-01-02",
       "label": "3+1 gratis"
      }
     },
@@ -682,8 +682,8 @@
       "kind": "multi",
       "buy": 4,
       "pay": 3,
-      "validFrom": "2027-01-01",
-      "validUntil": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validUntil": "2027-01-02",
       "label": "3+1 gratis"
      }
     },
@@ -866,7 +866,7 @@
    }
   },
   "aldi": {
-   "fetchedAt": "2027-01-01T13:16:23.981Z",
+   "fetchedAt": "2027-01-02T11:49:17.741Z",
    "stale": false,
    "products": {
     "ui": {
